@@ -1,7 +1,9 @@
 ---
 title: Electric Field Lines Visualization
 description: Interactive simulation visualizing electric field patterns around point charges, demonstrating electrostatic field direction, strength, and dipole configurations.
-image: /sims/electric-field-lines/electric-field-lines.png
+image: sims/electric-field-lines/electric-field-lines.png
+social:
+   cards: false
 og:image: /sims/electric-field-lines/electric-field-lines.png
 quality_score: 100
 ---

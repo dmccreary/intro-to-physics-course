@@ -1,7 +1,9 @@
 ---
 title: Banked Curve Speed Analysis
 description: Interactive exploration of how vehicle speed relative to ideal speed determines friction requirements on banked curves.
-image: /sims/banked-curve-speed/banked-curve-speed.png
+image: sims/banked-curve-speed/banked-curve-speed.png
+social:
+   cards: false
 og:image: /sims/banked-curve-speed/banked-curve-speed.png
 quality_score: 95
 ---

@@ -1,7 +1,9 @@
 ---
 title: Charging by Induction
 description: An interactive step-by-step simulation demonstrating how objects can be charged through electrostatic induction without direct contact.
-image: /sims/charging-induction/charging-induction.png
+image: sims/charging-induction/charging-induction.png
+social:
+   cards: false
 og:image: /sims/charging-induction/charging-induction.png
 quality_score: 95
 ---

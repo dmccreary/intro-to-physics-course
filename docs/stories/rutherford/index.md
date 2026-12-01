@@ -1,7 +1,7 @@
 ---
 title: The Gold Foil Surprise - Ernest Rutherford Discovers the Atom
 description: A graphic-novel story of how a New Zealand farm boy shot particles at gold and discovered that atoms are mostly empty space.
-image: /stories/rutherford/cover.png
+image: stories/rutherford/cover.png
 og:image: /stories/rutherford/cover.png
 twitter:image: /stories/rutherford/cover.png
 social:

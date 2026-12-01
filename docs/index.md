@@ -2,6 +2,8 @@
 title: Introduction to Physics
 description: An intelligent textbook on high school physics with many MicroSims of physics.
 image: img/cover.png
+social:
+   cards: false
 hide:
     toc
 ---

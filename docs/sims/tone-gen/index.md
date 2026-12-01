@@ -1,7 +1,7 @@
 ---
 title: Tone Generator MicroSim
 description: Interactive tone generator allowing users to create and hear audio tones at different frequencies.
-image: /sims/tone-gen/tone-gen.png
+image: sims/tone-gen/tone-gen.png
 og:image: /sims/tone-gen/tone-gen.png
 twitter:image: /sims/tone-gen/tone-gen.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Basic FFT MicroSim
 description: A basic demonstration of FFT with time on the top and frequency on the bottom of the MicroSim
-image: /sims/fft-basic/fft-basic.png
+image: sims/fft-basic/fft-basic.png
 og:image: /sims/fft-basic/fft-basic.png
 twitter:image: /sims/fft-basic/fft-basic.png
 social:

@@ -1,7 +1,9 @@
 ---
 title: Banked Curve Force Analysis
 description: Interactive force analysis diagram for a vehicle on a banked curve showing how the normal force provides centripetal force.
-image: /sims/banked-curve-forces/banked-curve-forces.png
+image: sims/banked-curve-forces/banked-curve-forces.png
+social:
+   cards: false
 og:image: /sims/banked-curve-forces/banked-curve-forces.png
 quality_score: 95
 ---

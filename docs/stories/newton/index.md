@@ -1,7 +1,7 @@
 ---
 title: The Plague Year - Isaac Newton's Impossible Summer
 description: A graphic-novel story of how Isaac Newton invented modern physics during a pandemic lockdown, then spent decades feuding with everyone.
-image: /stories/newton/cover.png
+image: stories/newton/cover.png
 og:image: /stories/newton/cover.png
 twitter:image: /stories/newton/cover.png
 social:

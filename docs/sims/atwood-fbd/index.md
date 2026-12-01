@@ -1,7 +1,9 @@
 ---
 title: Atwood Machine Free-Body Diagram
 description: Interactive visualization of free-body diagrams for the Atwood machine showing how to set up and solve the equations.
-image: /sims/atwood-fbd/atwood-fbd.png
+image: sims/atwood-fbd/atwood-fbd.png
+social:
+   cards: false
 og:image: /sims/atwood-fbd/atwood-fbd.png
 quality_score: 90
 ---

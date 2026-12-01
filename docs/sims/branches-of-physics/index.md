@@ -1,7 +1,9 @@
 ---
 title: Branches of Physics Dependency Graph
 description: Interactive vis-network visualization showing 11 major physics branches and 33 subbranches with their prerequisite dependencies
-image: /sims/branches-of-physics/branches-of-physics.png
+image: sims/branches-of-physics/branches-of-physics.png
+social:
+   cards: false
 og:image: /sims/branches-of-physics/branches-of-physics.png
 quality_score: 100
 ---

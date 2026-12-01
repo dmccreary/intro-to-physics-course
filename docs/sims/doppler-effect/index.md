@@ -1,7 +1,9 @@
 ---
 title: Doppler Effect Simulation
 description: An interactive MicroSim demonstrating how source motion affects observed frequency through wavefront compression and expansion.
-image: /sims/doppler-effect/doppler-effect.png
+image: sims/doppler-effect/doppler-effect.png
+social:
+   cards: false
 og:image: /sims/doppler-effect/doppler-effect.png
 quality_score: 95
 ---

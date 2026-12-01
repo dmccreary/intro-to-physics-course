@@ -2,7 +2,7 @@
 quality_score: 85
 title: Elasticity
 description: A MicroSim demonstrating how elasticity affects energy loss when a ball bounces off surfaces.
-image: /sims/elasticity/elasticity.png
+image: sims/elasticity/elasticity.png
 og:image: /sims/elasticity/elasticity.png
 twitter:image: /sims/elasticity/elasticity.png
 social:

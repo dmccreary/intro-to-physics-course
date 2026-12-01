@@ -1,7 +1,9 @@
 ---
 title: Hooke's Law Interactive Demonstration
 description: Explore the relationship between force, displacement, and spring constant according to Hooke's Law with an interactive spring and mass system.
-image: /sims/hookes-law-demo/hookes-law-demo.png
+image: sims/hookes-law-demo/hookes-law-demo.png
+social:
+   cards: false
 og:image: /sims/hookes-law-demo/hookes-law-demo.png
 quality_score: 95
 ---

@@ -1,7 +1,9 @@
 ---
 title: Energy Efficiency Comparison
 description: Interactive infographic comparing energy efficiency across common devices and processes
-image: /sims/energy-efficiency/energy-efficiency.png
+image: sims/energy-efficiency/energy-efficiency.png
+social:
+   cards: false
 og:image: /sims/energy-efficiency/energy-efficiency.png
 quality_score: 95
 ---

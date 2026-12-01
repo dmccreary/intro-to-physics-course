@@ -1,7 +1,9 @@
 ---
 title: Action-Reaction Pairs
 description: Interactive demonstration of Newton's Third Law through six real-world scenarios showing action-reaction force pairs.
-image: /sims/action-reaction/action-reaction.png
+image: sims/action-reaction/action-reaction.png
+social:
+   cards: false
 og:image: /sims/action-reaction/action-reaction.png
 quality_score: 95
 ---

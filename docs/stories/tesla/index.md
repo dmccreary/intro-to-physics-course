@@ -1,7 +1,7 @@
 ---
 title: The Man Who Lit the World - Nikola Tesla's Battle Against the Doubters
 description: A graphic-novel story of how a penniless immigrant with impossible dreams defeated the most powerful inventor in America and gave the world alternating current.
-image: /stories/tesla/cover.png
+image: stories/tesla/cover.png
 og:image: /stories/tesla/cover.png
 twitter:image: /stories/tesla/cover.png
 social:

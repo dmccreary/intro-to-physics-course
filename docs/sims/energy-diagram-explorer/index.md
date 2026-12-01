@@ -1,7 +1,9 @@
 ---
 title: Energy Diagram Explorer
 description: Interactive simulation exploring potential energy curves, kinetic energy, turning points, equilibrium positions, and conservation of energy with four different potential functions
-image: /sims/energy-diagram-explorer/energy-diagram-explorer.png
+image: sims/energy-diagram-explorer/energy-diagram-explorer.png
+social:
+   cards: false
 og:image: /sims/energy-diagram-explorer/energy-diagram-explorer.png
 quality_score: 100
 ---

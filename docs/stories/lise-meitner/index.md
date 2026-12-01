@@ -1,7 +1,7 @@
 ---
 title: The Fission Escape - The Untold Story of Lise Meitner
 description: A graphic-novel story of how Lise Meitner discovered nuclear fission while fleeing Nazi persecution, only to be denied the Nobel Prize.
-image: /stories/lise-meitner/cover.png
+image: stories/lise-meitner/cover.png
 og:image: /stories/lise-meitner/cover.png
 twitter:image: /stories/lise-meitner/cover.png
 social:

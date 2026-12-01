@@ -163,11 +163,12 @@ Open your browser to `http://localhost:8000`. The development server includes li
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch. Note: This does NOT commit source files—use git separately to manage your markdown content.
+Deployment is automatic: pushing to `main` triggers the
+`.github/workflows/docs.yml` GitHub Actions workflow, which builds the site
+with [Zensical](https://github.com/zensical/zensical) (`zensical build
+--clean`) and publishes it to GitHub Pages via Actions. `mkdocs gh-deploy`
+is no longer used for deployment—running it manually would push a stale
+`gh-pages` branch that Pages-from-Actions ignores.
 
 ### Using the Textbook
 

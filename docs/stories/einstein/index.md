@@ -1,7 +1,7 @@
 ---
 title: The Patent Clerk's Daydream - Einstein's Miracle Year
 description: A graphic-novel story of how a failed academic who couldn't get a teaching job revolutionized physics while examining patent applications.
-image: /stories/einstein/cover.png
+image: stories/einstein/cover.png
 og:image: /stories/einstein/cover.png
 twitter:image: /stories/einstein/cover.png
 social:

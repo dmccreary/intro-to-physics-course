@@ -1,7 +1,9 @@
 ---
 title: Gravitational Attractor
 description: Interactive simulation demonstrating gravitational attraction between particles and a central attractor, with collision physics and path tracing.
-image: /sims/gravitational-attractor/gravitational-attractor.png
+image: sims/gravitational-attractor/gravitational-attractor.png
+social:
+   cards: false
 og:image: /sims/gravitational-attractor/gravitational-attractor.png
 quality_score: 95
 ---

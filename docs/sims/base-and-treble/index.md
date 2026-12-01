@@ -1,7 +1,7 @@
 ---
 title: Bass and Treble Amplifier Controls
 description: Interactive simulation of classic amplifier frequency response with adjustable bass and treble controls.
-image: /sims/base-and-treble/base-and-treble.png
+image: sims/base-and-treble/base-and-treble.png
 og:image: /sims/base-and-treble/base-and-treble.png
 social:
    cards: false

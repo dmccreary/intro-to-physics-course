@@ -1,7 +1,9 @@
 ---
 title: Variable Force Work Calculation
 description: Interactive visualization showing work as the area under a force-position curve
-image: /sims/variable-force-work/variable-force-work.png
+image: sims/variable-force-work/variable-force-work.png
+social:
+   cards: false
 og:image: /sims/variable-force-work/variable-force-work.png
 quality_score: 95
 ---

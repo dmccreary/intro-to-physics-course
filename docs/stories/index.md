@@ -1,7 +1,9 @@
 ---
 title: Physics History Graphic Novels
 description: Graphic novel stories about the rebels, geniuses, and troublemakers who discovered how the universe works
-image: /stories/stories-cover.png
+image: stories/stories-cover.png
+social:
+   cards: false
 og:image: /stories/stories-cover.png
 hide:
     - toc

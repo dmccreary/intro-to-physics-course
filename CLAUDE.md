@@ -59,8 +59,9 @@ mkdocs build
 # Run local development server at http://localhost:8000
 mkdocs serve
 
-# Deploy to GitHub Pages (does NOT commit source files)
-mkdocs gh-deploy
+# Deployment is automatic via GitHub Actions (.github/workflows/docs.yml)
+# on every push to main: it runs `zensical build --clean` and publishes to
+# GitHub Pages. `mkdocs gh-deploy` is no longer used for deployment.
 ```
 
 ### Git Workflow

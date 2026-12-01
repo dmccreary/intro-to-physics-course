@@ -1,7 +1,9 @@
 ---
 title: Car on Curve MicroSim
 description: Interactive simulation showing centripetal force requirements for a car navigating a curve.
-image: /sims/car-on-curve/car-on-curve.png
+image: sims/car-on-curve/car-on-curve.png
+social:
+   cards: false
 og:image: /sims/car-on-curve/car-on-curve.png
 quality_score: 95
 ---

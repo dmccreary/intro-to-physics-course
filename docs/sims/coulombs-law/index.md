@@ -1,7 +1,9 @@
 ---
 title: Coulomb's Law Force Calculator
 description: Interactive simulation demonstrating Coulomb's Law - explore how electric force depends on charge magnitudes and separation distance between two point charges.
-image: /sims/coulombs-law/coulombs-law.png
+image: sims/coulombs-law/coulombs-law.png
+social:
+   cards: false
 og:image: /sims/coulombs-law/coulombs-law.png
 quality_score: 100
 ---

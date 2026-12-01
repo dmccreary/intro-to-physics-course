@@ -1,7 +1,9 @@
 ---
 title: Angled Tension Components
 description: Interactive visualization showing how the angle of an applied force affects its horizontal and vertical components.
-image: /sims/angled-tension/angled-tension.png
+image: sims/angled-tension/angled-tension.png
+social:
+   cards: false
 og:image: /sims/angled-tension/angled-tension.png
 quality_score: 95
 ---

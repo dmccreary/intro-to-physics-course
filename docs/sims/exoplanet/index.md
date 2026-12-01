@@ -1,7 +1,9 @@
 ---
 title: Exoplanet Transit Detection
 description: Interactive simulation demonstrating how astronomers detect exoplanets using the transit method, showing brightness dips as a planet passes in front of its star.
-image: /sims/exoplanet/exoplanet.png
+image: sims/exoplanet/exoplanet.png
+social:
+   cards: false
 og:image: /sims/exoplanet/exoplanet.png
 quality_score: 100
 ---

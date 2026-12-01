@@ -1,7 +1,9 @@
 ---
 title: Collision Types Comparison
 description: Interactive simulation comparing elastic, inelastic, and perfectly inelastic collisions demonstrating conservation of momentum and kinetic energy principles.
-image: /sims/collision-types/collision-types.png
+image: sims/collision-types/collision-types.png
+social:
+   cards: false
 og:image: /sims/collision-types/collision-types.png
 quality_score: 95
 ---

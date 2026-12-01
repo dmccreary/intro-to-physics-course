@@ -1,7 +1,9 @@
 ---
 title: Capacitor Charging and Discharging
 description: Interactive simulation showing how capacitors store and release energy in RC circuits with exponential charging/discharging behavior
-image: /sims/capacitor-charging-discharging/capacitor-charging-discharging.png
+image: sims/capacitor-charging-discharging/capacitor-charging-discharging.png
+social:
+   cards: false
 og:image: /sims/capacitor-charging-discharging/capacitor-charging-discharging.png
 twitter:image: /sims/capacitor-charging-discharging/capacitor-charging-discharging.png
 quality_score: 90

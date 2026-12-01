@@ -1,7 +1,9 @@
 ---
 title: Angular Momentum Vector Visualization
 description: Visualize angular momentum as a vector quantity showing the right-hand rule for determining direction.
-image: /sims/angular-momentum-vector/angular-momentum-vector.png
+image: sims/angular-momentum-vector/angular-momentum-vector.png
+social:
+   cards: false
 og:image: /sims/angular-momentum-vector/angular-momentum-vector.png
 twitter:image: /sims/angular-momentum-vector/angular-momentum-vector.png
 quality_score: 95

@@ -1,7 +1,7 @@
 ---
 title: Breaking Parity - Chien-Shiung Wu and the Fall of a Law
 description: A graphic-novel story of how Chien-Shiung Wu's brilliant experiment overturned a fundamental law of physics, only to be denied the Nobel Prize.
-image: /stories/chien-shiung-wu/cover.png
+image: stories/chien-shiung-wu/cover.png
 og:image: /stories/chien-shiung-wu/cover.png
 twitter:image: /stories/chien-shiung-wu/cover.png
 social:

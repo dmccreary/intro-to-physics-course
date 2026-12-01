@@ -1,7 +1,9 @@
 ---
 title: Atwood Machine
 description: Interactive simulation of the classic Atwood machine with adjustable masses.
-image: /sims/atwood-machine/atwood-machine.png
+image: sims/atwood-machine/atwood-machine.png
+social:
+   cards: false
 og:image: /sims/atwood-machine/atwood-machine.png
 quality_score: 95
 ---

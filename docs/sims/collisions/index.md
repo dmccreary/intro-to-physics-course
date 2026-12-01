@@ -1,7 +1,9 @@
 ---
 title: Elastic Collisions
 description: Interactive simulation demonstrating elastic collisions between particles of varying masses, showing momentum and energy conservation with velocity vectors and collision visualization.
-image: /sims/collisions/collisions.png
+image: sims/collisions/collisions.png
+social:
+   cards: false
 og:image: /sims/collisions/collisions.png
 quality_score: 95
 ---

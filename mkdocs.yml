@@ -219,6 +219,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.png
@@ -242,8 +244,23 @@ plugins:
   - search
   - social
 
+# MkDocs-only guard: log a warning when someone previews this book with
+# `mkdocs serve`. MkDocs doesn't rewrite relative <iframe src> paths, so
+# MicroSims embedded in chapter pages appear as broken frames in that
+# preview. Zensical never loads `hooks:` entries, so this stays silent
+# under `zensical build`/`serve` and under `mkdocs build --strict`.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
+
+# Scratch/working files that live under docs_dir but should never be part
+# of the built site. Globs are substring-match, not prefix-anchored, per
+# the fleet-wide lesson (see zensical-test/docs/fleet-rollout-status.md).
+exclude_docs: |
+  **/TODO.md
+  **/TODO.txt
+  **/*.backup
+  stories/list-of-possible-stories.md
+  stories/tesla/image-sizes.md
 
 markdown_extensions:
   - md_in_html

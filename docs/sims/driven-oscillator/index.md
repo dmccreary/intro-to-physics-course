@@ -1,7 +1,9 @@
 ---
 title: Driven Oscillator Interactive MicroSim
 description: Interactive simulation showing how a driven oscillator responds to different driving frequencies, demonstrating resonance when the driving frequency matches the natural frequency.
-image: /sims/driven-oscillator/driven-oscillator.png
+image: sims/driven-oscillator/driven-oscillator.png
+social:
+   cards: false
 og:image: /sims/driven-oscillator/driven-oscillator.png
 quality_score: 95
 ---

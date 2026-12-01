@@ -1,7 +1,7 @@
 ---
 title: Eureka! - The Genius of Archimedes
 description: A graphic-novel story of how Archimedes discovered the principles of buoyancy and density while solving a royal mystery.
-image: /stories/archimedes/cover.png
+image: stories/archimedes/cover.png
 og:image: /stories/archimedes/cover.png
 twitter:image: /stories/archimedes/cover.png
 social:

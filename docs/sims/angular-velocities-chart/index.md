@@ -1,7 +1,9 @@
 ---
 title: Comparative Angular Velocities Chart
 description: An interactive horizontal bar chart comparing angular velocities of common rotating objects on a logarithmic scale.
-image: /sims/angular-velocities-chart/angular-velocities-chart.png
+image: sims/angular-velocities-chart/angular-velocities-chart.png
+social:
+   cards: false
 og:image: /sims/angular-velocities-chart/angular-velocities-chart.png
 quality_score: 85
 ---
