@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/intro-to-physics-course/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Fintro--to--physics--course-blue?logo=github)](https://github.com/dmccreary/intro-to-physics-course/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -16,7 +17,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/intro-to-physics
 
 ## Overview
 
-This is an AI-generated intelligent textbook for a comprehensive year-long high school physics course, designed for grades 10-12 students who have completed Algebra II and Geometry. Built using MkDocs with the Material theme, it incorporates a learning graph with concept dependencies, interactive MicroSims (p5.js simulations), and AI-assisted content generation structured on the Revised Bloom's Taxonomy (2001).
+This is an AI-generated intelligent textbook for a comprehensive year-long high school physics course, designed for grades 10-12 students who have completed Algebra II and Geometry. Built using MkDocs with the Material theme (it also builds with Zensical, the Rust-based successor to MkDocs from the same team), it incorporates a learning graph with concept dependencies, interactive MicroSims (p5.js simulations), and AI-assisted content generation structured on the Revised Bloom's Taxonomy (2001).
 
 The course develops students' scientific literacy through systematic progression from foundational knowledge to creative application. Students master 200+ physics concepts across 12 taxonomies—from scientific foundations through kinematics, dynamics, energy, momentum, rotation, oscillations, waves, sound, light, optics, and electricity. The textbook uses concept dependency graphs to ensure proper prerequisite sequencing, making it a Level 2+ intelligent textbook with rich interactive elements.
 
@@ -124,6 +125,7 @@ This project uses MkDocs with the Material theme. Install using pip:
 ```bash
 pip install mkdocs
 pip install mkdocs-material
+pip install zensical          # also builds with Zensical, the Rust-based successor to MkDocs
 ```
 
 Or using conda:
@@ -149,6 +151,7 @@ Add the export command to your `~/.zshrc` file for persistence.
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 This generates static HTML files in the `site/` directory.
@@ -157,6 +160,7 @@ This generates static HTML files in the `site/` directory.
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`. The development server includes live reload—changes to markdown files automatically refresh your browser.
@@ -366,6 +370,7 @@ This project stands on the shoulders of giants in the open source and educationa
 **Core Technologies:**
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful, responsive theme with advanced features
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[Python](https://www.python.org/)** - Data processing, graph analysis, and build automation
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for open source educational projects
 
